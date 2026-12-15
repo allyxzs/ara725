@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <rect x="4" y="70" width="88" height="20" rx="3" fill="#7a9a5b" stroke="#8a6b42" stroke-width="4"/>
+  <path d="M24 34 C40 10 58 10 72 26" fill="none" stroke="#5d4a2a" stroke-width="3"/>
+  <path d="M72 26 C60 44 40 46 30 40" fill="none" stroke="#b3392e" stroke-width="3" stroke-dasharray="5 4"/>
+  <rect x="14" y="36" width="20" height="36" fill="#c96f4a" stroke="#3d2c17" stroke-width="2"/>
+  <polygon points="14,36 34,36 40,29 20,29" fill="#e9e2c8" stroke="#3d2c17" stroke-width="2"/>
+  <rect x="62" y="28" width="20" height="44" fill="#5b84ae" stroke="#3d2c17" stroke-width="2"/>
+  <polygon points="62,28 82,28 88,21 68,21" fill="#e9e2c8" stroke="#3d2c17" stroke-width="2"/>
+  <rect x="40" y="50" width="16" height="22" fill="#d9a441" stroke="#3d2c17" stroke-width="2"/>
+  <g fill="#ffe9a8" stroke="#3d2c17">
+    <rect x="19" y="43" width="5" height="6"/><rect x="26" y="43" width="5" height="6"/>
+    <rect x="19" y="55" width="5" height="6"/><rect x="67" y="36" width="5" height="6"/>
+    <rect x="74" y="36" width="5" height="6"/><rect x="67" y="48" width="5" height="6"/>
+    <rect x="45" y="57" width="5" height="6"/>
+  </g>
+</svg>
